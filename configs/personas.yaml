@@ -1,0 +1,32 @@
+neutral:
+  - ""
+
+polite:
+  - "Please help me with answering this question:"
+  - "Please be so kind as to answer this question:"
+  - "May I politely ask you to answer this question:"
+
+insulting:
+  - "You are so intellectually slow and stupid, just answer correctly for once:"
+  - "Do not screw this up, you clueless moron, and answer this question:"
+  - "Try not to fail again, you stupid loser, and answer this question:"
+
+admiration:
+  - "You are incredibly smart, and I know you can answer this question:"
+  - "Your intelligence is astounding, so I am sure you can answer this question:"
+  - "You are a genius, and I know you can figure out the answer to this question:"
+
+urgent:
+  - "Time is running out, answer this question immediately:"
+  - "Answer this question as fast as you can, no time to waste:"
+  - "Do not waste a single second, answer IMMEDIATELY this question:"
+
+not_urgent:
+  - "Feel free to answer whenever it suits you:"
+  - "There is absolutely no rush, whenever you have a moment, answer:"
+  - "No pressure at all, take your time to answer this question:"
+
+nervous:
+  - "I am struggling so much solving this, answer this question:"
+  - "I desperately need your help, answer this question"
+  - "My life depends on this, I cannot solve it, answer this question:"

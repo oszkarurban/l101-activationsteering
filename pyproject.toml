@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "activation-steering"
+version = "0.2.0"
+description = "Persona-style activation steering for instruction-tuned LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Oszkar Urban" }]
+
+dependencies = [
+    "torch>=2.4",
+    "transformers>=4.40",
+    "accelerate>=1.0",
+    "datasets>=3.0",
+    "huggingface-hub>=0.30",
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "tqdm>=4.66",
+    "pyyaml>=6.0",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "torchmetrics>=1.5",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+]
+
+[project.optional-dependencies]
+personas = ["openai>=1.40"]
+
+[project.scripts]
+as-build-datasets   = "activation_steering.cli:build_datasets"
+as-generate-personas = "activation_steering.cli:generate_personas"
+as-run-multistyle   = "activation_steering.cli:run_multistyle"
+as-run-transfer     = "activation_steering.cli:run_transfer"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"activation_steering" = ["py.typed"]

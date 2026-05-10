@@ -1,0 +1,25 @@
+defaults:
+  batch_size: 32
+  alpha_values: [0, 5.0, 7.5, 10.0, 12.5, 15.0]
+  steering_split: 0.4
+  layers: [11, 12, 13, 14, 15, 16]
+
+datasets:
+  myt:
+    csv_path: data/processed/mindyourtone_mc.csv
+    steering_split: 0.2
+    layers: [12, 13]
+
+  elemm:
+    csv_path: data/processed/mmlu_elem_math_mc.csv
+
+  truthqa:
+    csv_path: data/processed/truthfulqa_mc.csv
+
+  raceSUB:
+    csv_path: data/processed/race_SUBSET_mc.csv
+
+transfer:
+  source_layers: [9, 10, 11, 12, 13, 14]
+  steering_split: 0.4
+  targets: [elemm, raceSUB, truthqa]
